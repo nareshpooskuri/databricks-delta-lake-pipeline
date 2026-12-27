@@ -1,0 +1,10 @@
+input_path: data/sales.csv
+output_dir: out
+bronze_table: bronze.sales
+silver_table: silver.sales
+gold_table: gold.daily_region_sales
+
+
+
+
+
